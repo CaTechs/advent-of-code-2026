@@ -56,7 +56,6 @@ def testRotatedSquare(grid, firstY, firstX, y, x):
 	# I.E. si first est le coin en haut à gauche, second est en haut à droite.
 	# Le fait de ne tester qu'un seul sens permet de ne pas avoir de doublon dans notre compte
 
-
 	diffY, diffX = firstY - y, firstX - x # On prend le décalage en ligne et colonne entre nos deux coin
 	cornerThree = (firstY + diffX, firstX - diffY) # Vu que c'est un carré, on peut en déduire les deux autres coin
 	# Donc si entre coinUn et deux, on fait +3 ligne et +6 colonne (+3y, +6x)
